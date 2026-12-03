@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 构建产物
+build/
+build_setup/
+dist/
+payload.zip
+*.spec.bak
+
+# 运行时数据（不上传个人配置与存档）
+存档/
+替换备份/
+配置数据/game_config.json
+配置数据/webdav_config.json
+配置数据/jinli_debug.log
+配置数据/error.log
+配置数据/webengine/
+
+# 系统/编辑器
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+_git_commit.py
