@@ -1344,6 +1344,30 @@ class MainWindow(QWidget):
         )
         self.game_lib_ad_btn.clicked.connect(self.open_game_library)
         side_layout.addWidget(self.game_lib_ad_btn)
+
+        # GitHub 仓库入口
+        self.github_repo_btn = QPushButton("⭐ GitHub 仓库\n开源地址 · 点击访问 ↗")
+        self.github_repo_btn.setObjectName("GitHubRepoBtn")
+        self.github_repo_btn.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.github_repo_btn.setFocusPolicy(Qt.FocusPolicy.NoFocus)
+        self.github_repo_btn.setToolTip("https://github.com/jinli66772/jinli-save")
+        self.github_repo_btn.setFixedHeight(52)
+        self.github_repo_btn.setStyleSheet(
+            "QPushButton#GitHubRepoBtn {"
+            " background-color: transparent;"
+            " color: #8D8073; border: 1px dashed #5A4A3B;"
+            " border-radius: 9px; padding: 6px 10px;"
+            " font-size: 12px; font-weight: 600; text-align: left; }"
+            "QPushButton#GitHubRepoBtn:hover {"
+            " background-color: #241E19; color: #ED854A;"
+            " border: 1px dashed #ED854A; }"
+        )
+        self.github_repo_btn.clicked.connect(
+            lambda: QDesktopServices.openUrl(
+                QUrl("https://github.com/jinli66772/jinli-save")
+            )
+        )
+        side_layout.addWidget(self.github_repo_btn)
         side_layout.addStretch(1)
 
         footer = QLabel("🌿 本地优先 · 云备份可选")

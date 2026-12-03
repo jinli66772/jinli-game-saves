@@ -2,6 +2,8 @@
 
 🌿 一款 Windows 游戏存档管理工具：备份、替换、云同步、自动探测存档路径，界面与 [槿篱游戏库](https://game.jinlizhijia.top/games) 统一风格。
 
+项目地址：https://github.com/jinli66772/jinli-save
+
 基于 Python 3 + PySide6 构建，免安装绿色版与安装向导两种分发方式。
 
 ## 功能特性
